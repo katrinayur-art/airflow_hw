@@ -1,0 +1,31 @@
+data/
+!data/train/
+!data/test/
+data/models/
+data/predictions/
+
+# Логи и временные файлы
+logs/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Docker
+.env
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Системные файлы
+.DS_Store
+Thumbs.db
